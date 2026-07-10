@@ -12,6 +12,6 @@
 ---
 
 ### 🔗 Let's connect
-- 📬 [Telegram](https://t.me/furqon061024) &nbsp; 📸 [Instagram](https://instagram.com/furqon061024) &nbsp; 📘 [Facebook](https://facebook.com/TurgunboyevaAdolatxon)  &nbsp; 💼 [LinkedIn](https://) &nbsp; 📝 [Teletype blog]() &nbsp; 🌐 [Portfolio]() &nbsp; 🧠 [LeetCode]() &nbsp; 🧩 [Codewars]() 
+- 📬 [Telegram](https://t.me/furqon0610) &nbsp; 📸 [Instagram](https://instagram.com/furqon061024) &nbsp; 📘 [Facebook](https://facebook.com/TurgunboyevaAdolatxon)  &nbsp; 💼 [LinkedIn](https://) &nbsp; 📝 [Teletype blog]() &nbsp; 🌐 [Portfolio]() &nbsp; 🧠 [LeetCode]() &nbsp; 🧩 [Codewars]() 
 
 ---
