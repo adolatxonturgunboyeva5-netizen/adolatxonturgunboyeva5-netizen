@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Turgunov Dostonbek...</h1>
+<h1 align="center">Hi 👋, I'm Turg'unboyeva Adolatxon...</h1>
 <h3 align="center">Frontend Developer from Uzbekistan.</h3>
 
 ---
@@ -12,6 +12,6 @@
 ---
 
 ### 🔗 Let's connect
-- 📬 [Telegram](https://t.me/Tme0813) &nbsp; 📸 [Instagram](https://instagram.com/USERNAME) &nbsp; 📘 [Facebook](https://facebook.com/dostonbek.turgunov)  &nbsp; 💼 [LinkedIn](https://www.linkedin.com/feed/) &nbsp; 📝 [Teletype blog](https://teletype.in/@turgunovdostonbek) &nbsp; 🌐 [Portfolio](https://portfolio1398.vercel.app/) &nbsp; 🧠 [LeetCode](https://leetcode.com/u/TurgunovDostonbek) &nbsp; 🧩 [Codewars](https://www.codewars.com/dashboard) 
+- 📬 [Telegram](https://t.me/furqon061024) &nbsp; 📸 [Instagram](https://instagram.com/furqon061024) &nbsp; 📘 [Facebook](https://facebook.com/TurgunboyevaAdolatxon)  &nbsp; 💼 [LinkedIn](https://) &nbsp; 📝 [Teletype blog]() &nbsp; 🌐 [Portfolio]() &nbsp; 🧠 [LeetCode]() &nbsp; 🧩 [Codewars]() 
 
 ---
